@@ -1,0 +1,8 @@
+GED/
+GED_*/
+logs/
+models/
+images/
+data/PRIO-GRID Yearly*
+.Rhistory
+.RData
